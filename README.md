@@ -1,0 +1,2 @@
+# proj_d7b-ai-powered-code-generation-saas---onboarding-flow
+A web-based SaaS platform that empowers developers to build production-ready software by describing what they want and having code generated automatically. This project focuses on delivering a polished, guided post-registration onboarding experience that walks verified users through a sequential journey — from account creation to their first AI-gen
